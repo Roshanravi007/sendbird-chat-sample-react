@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "https://sendbird.github.io/sendbird-chat-sample-react/static/css/main.5837df3c.css",
+    "main.js": "https://sendbird.github.io/sendbird-chat-sample-react/static/js/main.7492bbc1.js",
+    "static/js/211.9729609c.chunk.js": "https://sendbird.github.io/sendbird-chat-sample-react/static/js/211.9729609c.chunk.js",
+    "static/js/277.c66db76c.chunk.js": "https://sendbird.github.io/sendbird-chat-sample-react/static/js/277.c66db76c.chunk.js",
+    "static/js/895.c3e6df99.chunk.js": "https://sendbird.github.io/sendbird-chat-sample-react/static/js/895.c3e6df99.chunk.js",
+    "index.html": "https://sendbird.github.io/sendbird-chat-sample-react/index.html",
+    "main.5837df3c.css.map": "https://sendbird.github.io/sendbird-chat-sample-react/static/css/main.5837df3c.css.map",
+    "main.7492bbc1.js.map": "https://sendbird.github.io/sendbird-chat-sample-react/static/js/main.7492bbc1.js.map",
+    "211.9729609c.chunk.js.map": "https://sendbird.github.io/sendbird-chat-sample-react/static/js/211.9729609c.chunk.js.map",
+    "895.c3e6df99.chunk.js.map": "https://sendbird.github.io/sendbird-chat-sample-react/static/js/895.c3e6df99.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5837df3c.css",
+    "static/js/main.7492bbc1.js"
+  ]
+}
